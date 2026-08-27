@@ -1,0 +1,51 @@
+/*
+ * Student Name: Ricky Duka
+ * Assignment: ToolSet Test
+ * Program Description: This program is a test to see if everything is working correctly.
+ */
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    cout << "TOOLSET TEST" << endl;
+    cout << "Student: Ricky Duka" << endl;
+    cout << "Course/Section: CISP360" << endl;
+    cout << "Status: Toolset working!" << endl;
+    return 0;
+}
+
+/*
+ * Repair Log
+ *
+ * 1. Original problem: included iostream incorrectly
+ *    Compiler message or symptom: error: use of undeclared identifier 'iostream'
+ *    Correction: include --> #include
+ *
+ * 2. Original problem: missing semicolon
+ *    Compiler message or symptom: expected ';' after namespace name
+ *    Correction: added a semicolon to ln 8
+ *
+ * 3. Original problem: missing semicolon
+ *    Compiler message or symptom: expected ';' after expression
+ *    Correction: added a semicolon to ln 12
+ *
+ * 4. Original problem: missing < in insertion operator
+ *    Compiler message or symptom: reference to overloaded function could not be resolved; did you mean to call it?
+ *    Correction: added < to ln 12 to make the insertion operator correct
+ *
+ * 5. Original problem: typo in endl
+ *    Compiler message or symptom: use of undeclared identifier 'end1'
+ *    Correction: changed end1 to endl
+ *
+ * 6. Original problem: main returns a string instead of an int
+ *    Compiler message or symptom: cannot initialize return object of type 'int' with an lvalue of type 'const char[2]'
+ *    Correction: removed double quotes to make the return statement return an int on ln 16
+ *
+ * 7. Original problem: function name typo
+ *    Compiler message or symptom: undefined reference to `main'
+ *    Correction: made Main lowercase
+ *
+ * Continue through repair 7.
+ */
