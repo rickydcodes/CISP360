@@ -1,0 +1,47 @@
+/*
+ * Student Name: Ricky Duka
+ * Assignment: Early Coding Check
+ * Program Description: This program prints a receipt when given an item name, quantity, and unit price.
+ */
+
+#include <iostream>
+#include <iomanip>
+#include <string>
+using namespace std;
+
+int main() {
+    const int col1Width = 12;
+    const int col2Width = 12;
+    const int col3Width = 14;
+    const int col4Width = 12;
+    
+    string itemName;
+    int quantity;
+    double unitPrice;
+    double subtotal;
+
+    cout << "Mini Receipt\n" << endl;
+    cout << "Enter an item name:\t";
+    getline(cin, itemName);
+
+    cout << "How many of '" << itemName << "' do you have?\t";
+    cin >> quantity;
+
+    cout << "How much does '" << itemName << "' cost?\t";
+    cin >> unitPrice;
+
+    subtotal = quantity * unitPrice;
+
+    cout << left << setw(col1Width) << "ITEM";
+    cout << right << setw(col2Width) << "QUANTITY";
+    cout << setw(col3Width) << "UNIT PRICE";
+    cout << setw(col4Width) << "SUBTOTAL" << endl;
+
+    cout << fixed << setprecision(2);
+    cout << left << setw(col1Width) << itemName;
+    cout << right << setw(col2Width) << quantity;
+    cout << setw(col3Width) << unitPrice;
+    cout << setw(col4Width) << subtotal << endl;
+
+    return 0;
+}
